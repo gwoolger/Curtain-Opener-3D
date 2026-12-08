@@ -43,3 +43,5 @@ The CAD models are designed for M3 screws, with space for threaded inserts. Fema
 | M3 Nuts | $1.05 | [Aliexpress](https://aliexpress.com) |
 | | | |
 | **Total** | **$27.87** | |
+
+[BOM.csv](BOM.csv) is the Half Life project grant, as that cannot be changed, as it gets overwritten during syncs, so have the updated BOM of what I purchsed in [BOM_what_i_purchased.csv](BOM_what_i_purchased.csv)
